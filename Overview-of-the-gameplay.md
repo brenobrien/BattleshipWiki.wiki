@@ -8,6 +8,6 @@ Battleship is a turn based guessing game where two players attempt to the sink t
 
 
 ## Audio Style
-
+Sound effects reflect  
 
 http://www.2flashgames.com/f/f-179.htm
