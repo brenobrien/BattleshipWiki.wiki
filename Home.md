@@ -2,3 +2,10 @@
 
 ## Battleship Game Design Document
 Created By Brendan O'Brien and Kristian Admiraal
+
+* [Home](https://github.com/brenobrien/BattleshipWiki/wiki/Home)
+* [Overview of the Gameplay](https://github.com/brenobrien/BattleshipWiki/wiki/Overview-of-the-Gameplay)
+* Game Screens and Flow
+* User Interface
+* Gameplay
+* Assets
