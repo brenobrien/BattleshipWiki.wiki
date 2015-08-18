@@ -1,4 +1,4 @@
-# Welcome to the BattleshipWiki wiki!
-test
-# Overview of the Gameplay
-this is a test
+# Welcome to the Battleship wiki!
+
+## Battleship Game Design Document
+Created By Brendan O'Brien and Kristian Admiraal
