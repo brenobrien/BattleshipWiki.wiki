@@ -5,7 +5,7 @@ Battleship is a turn based guessing game where two players attempt to the sink t
 As the game is created using flash, it is able to run on nearly any platform that has a browser and supports flash. As the game was published in 2003, it would've been unlikely to run on anything other than a desktop computer or laptop running Windows, MacOS or Linux. 
 
 ## Visual Style
-The ships on the board are represented using isometric projection. The colours used are grey for the the background and ships and two tone blue grid representing the water. 
+The ships on the grid are represented using isometric projection. The colours used are grey for the the background and ships and two tone blue grid representing the water. 
 
 ## Audio Style
 Sound effects reflect the firing of real life weapons when the player guesses a point on the grid. A large explosion sound plays when the location had an enemy ship in it or a water splash if it was a miss.
