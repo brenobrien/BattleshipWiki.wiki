@@ -1,5 +1,5 @@
 # Overview of the Gameplay
-Battleship - General Quarters II is a turn based guessing game where two players attempt to the sink the opponent's entire fleet without him sinking the player's first. The player places their ships of varying size onto a grid and begins the game when they are ready. The player then selects a position on the opponents grid, if a ship was in that position then that square is marked as destroyed. 
+Battleship is a turn based guessing game where two players attempt to the sink the opponent's entire fleet without him sinking the player's first. The player places their ships of varying size onto a grid and begins the game when they are ready. The player then selects a position on the opponents grid, if a ship was in that position then that square is marked as destroyed. 
 
 ## Target Platform
 As the game is created using flash, it is able to run on nearly any platform that has a browser and supports flash. As the game was published in 2003, it would've been unlikely to run on anything other than a desktop computer or laptop running Windows, MacOS or Linux. 
