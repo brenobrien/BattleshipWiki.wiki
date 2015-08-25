@@ -6,6 +6,7 @@ As the game is created using flash, it is able to run on nearly any platform tha
 
 ## Visual Style
 The ships on the grid are represented using isometric projection. The colours used are grey for the the background and ships and two tone blue grid representing the water. 
+The background is a grey textured steel panel as commonly seen on army equipment.
 
 ## Audio Style
 Sound effects reflect the firing of real life weapons when the player guesses a point on the grid. A large explosion sound plays when the location had an enemy ship in it or a water splash if it was a miss.
