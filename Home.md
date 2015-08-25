@@ -7,5 +7,5 @@ Created By Brendan O'Brien and Kristian Admiraal
 * [Overview of the Gameplay](https://github.com/brenobrien/BattleshipWiki/wiki/Overview-of-the-Gameplay)
 * Game Screens and Flow
 * User Interface
-* Gameplay
+* [Gameplay](https://github.com/brenobrien/BattleshipWiki/wiki/Gameplay)
 * Assets
