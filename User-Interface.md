@@ -12,3 +12,5 @@ The game now displays both the the players and the AI's grid on the same screen.
 During the battle, a guide of all the ship types and their status is displayed in the bottom left corner.
 
 The character appears and displays a text confirmation of every successful hit and when the ship has successful sunk.
+
+[[/battleships_3.jpg]]
