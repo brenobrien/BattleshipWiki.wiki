@@ -13,4 +13,4 @@ During the battle, a guide of all the ship types and their status is displayed i
 
 The character appears and displays a text confirmation of every successful hit and when the ship has successful sunk.
 
-[[/battleships_3.jpg]]
+[[battleships_3.jpg]]
