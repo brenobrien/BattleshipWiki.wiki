@@ -8,4 +8,4 @@ Created By Brendan O'Brien and Kristian Admiraal
 * [Game Screens and Flow](https://github.com/brenobrien/BattleshipWiki/wiki/Game-Screens-and-Flow)
 * [User Interface](https://github.com/brenobrien/BattleshipWiki/wiki/User-Interface)
 * [Gameplay](https://github.com/brenobrien/BattleshipWiki/wiki/Gameplay)
-* Assets
+* [Assets](https://github.com/brenobrien/BattleshipWiki/wiki/Assets)
